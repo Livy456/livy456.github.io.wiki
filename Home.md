@@ -21,16 +21,3 @@
 
 ## **Demonstration**
 >insert demo video when it is made  
-
-### _Meet the team behind Introspect_
-Aishwarya 
->Description  
-
-Catherine 
->Description  
- 
-Olivia 
->Description  
- 
-Sagar
->Description  
