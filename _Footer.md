@@ -1,1 +1,5 @@
-Check out our other projects on GitHub:
+Meet the team behind Introspect
+Aishwarya  
+Catherine  
+Olivia  
+Sagar
